@@ -1,1 +1,63 @@
-<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Where is My Train · Independent web client</title><link rel=stylesheet href="style.css"><main></main><script src="data.js"></script><script src="app.js"></script><script src="tracking.js"></script></html>
+<!doctype html>
+<html lang="en-IN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where is My Train Online | Live Train Running Status</title>
+<meta name="description" content="Check live train status by train number or name, find trains between stations and compare Indian Railways timetables, delays and station departures.">
+<link rel="canonical" href="https://whereismytrain.online/">
+<meta property="og:title" content="Where is My Train Online | Live Train Running Status">
+<meta property="og:description" content="Check live train status by train number or name, find trains between stations and compare Indian Railways timetables, delays and station departures.">
+<meta property="og:url" content="https://whereismytrain.online/">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="style.css">
+<style>
+.guide{padding:18px;line-height:1.5;font-size:15px;color:var(--ink)}
+.guide h1{font-size:21px;line-height:1.25;margin:0 0 10px}
+.guide h2{font-size:17px;margin:18px 0 4px}
+.guide p{margin:4px 0 12px}
+.guide a{color:#105fa5;text-decoration:underline;text-underline-offset:3px}
+.dark .guide a{color:#98cbff}
+.guide nav a{display:block;padding:10px 0;border-bottom:1px solid var(--line)}
+.guide .action{display:block;background:#1461a5;color:white;border-radius:7px;padding:12px;text-align:center;text-decoration:none;font-weight:bold;margin:16px 0}
+.guide table{border-collapse:collapse;width:100%;font-size:14px;text-align:left}
+.guide td,.guide th{padding:9px 4px;border-bottom:1px solid var(--line)}
+.guide td:first-child{width:48%}
+.guide caption{text-align:left;font-weight:bold;padding-top:12px}
+.guide small{display:block;color:var(--muted);line-height:1.45;font-size:13px;margin-top:12px}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Where is My Train Online","url":"https://whereismytrain.online/"}</script>
+<script defer src="data.js"></script>
+<script defer src="app.js"></script>
+<script defer src="tracking.js"></script>
+</head><body><main>
+<noscript><style>#loading{display:none}</style>Enable JavaScript for live searches. You can read the timetables below without it.</noscript>
+<div class="note" id="loading">Loading train search…</div>
+<div class="guide" id="guide">
+<h1>Live train running status in India</h1>
+<p>Search by train number or name to see the last reported station, delay and upcoming stops. Choose the date your train left its first station, even if you board after midnight.</p>
+<h2>Find trains between stations</h2>
+<p>Enter station names or codes, such as New Delhi (NDLS) and Kanpur Central (CNB). Select Find trains, then filter by travel day or sort by journey time.</p>
+<h2>Train routes and timetables</h2>
+<nav aria-label="Train schedules"><a href="train-12004.html">12004 · Lucknow Jn. Swarn Shatabdi Express</a>
+<a href="train-12003.html">12003 · New Delhi Swarn Shatabdi Express</a>
+<a href="train-22436.html">22436 · Varanasi Vande Bharat Express</a>
+<a href="train-22435.html">22435 · New Delhi Vande Bharat Express</a>
+<a href="train-12560.html">12560 · Shiv Ganga Express</a>
+<a href="train-12559.html">12559 · Shiv Ganga Express</a></nav>
+<h2>What does “Timetable only” mean?</h2>
+<p>The times shown are scheduled. Check the latest report time before travelling. For departures from one station, use the station departure board.</p>
+<small>Where is My Train is an independent web tracker, unaffiliated with Google or Indian Railways. Live reports from Loko can be delayed or unavailable.</small>
+</div>
+</main>
+<script>
+const trainGuide=document.getElementById('guide').outerHTML
+document.addEventListener('DOMContentLoaded',()=>{
+ const number=location.hash.slice(1)
+ if(/^\d{5}$/.test(number) && typeof route==='function' && typeof R!=='undefined' && R[number]){
+   history.replaceState(null,'',location.pathname+location.search)
+   route(number)
+ }
+ const loading=document.getElementById('loading')
+ if(loading)loading.textContent='Search could not load. Refresh to retry or browse the timetables below.'
+})
+</script></body></html>
