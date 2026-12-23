@@ -2,10 +2,10 @@
 <html lang="en-IN"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Where is My Train Online | Live Train Running Status</title>
+<title>Live Train Running Status | Where is My Train Online</title>
 <meta name="description" content="Check live train status by train number or name, find trains between stations and compare Indian Railways timetables, delays and station departures.">
 <link rel="canonical" href="https://whereismytrain.online/">
-<meta property="og:title" content="Where is My Train Online | Live Train Running Status">
+<meta property="og:title" content="Live Train Running Status | Where is My Train Online">
 <meta property="og:description" content="Check live train status by train number or name, find trains between stations and compare Indian Railways timetables, delays and station departures.">
 <meta property="og:url" content="https://whereismytrain.online/">
 <meta property="og:type" content="website">
@@ -18,6 +18,7 @@
 .guide a{color:#105fa5;text-decoration:underline;text-underline-offset:3px}
 .dark .guide a{color:#98cbff}
 .guide nav a{display:block;padding:10px 0;border-bottom:1px solid var(--line)}
+.guide nav span{display:block;color:var(--muted);font-size:13px}
 .guide .action{display:block;background:#1461a5;color:white;border-radius:7px;padding:12px;text-align:center;text-decoration:none;font-weight:bold;margin:16px 0}
 .guide table{border-collapse:collapse;width:100%;font-size:14px;text-align:left}
 .guide td,.guide th{padding:9px 4px;border-bottom:1px solid var(--line)}
@@ -37,13 +38,23 @@
 <p>Search by train number or name to see the last reported station, delay and upcoming stops. Choose the date your train left its first station, even if you board after midnight.</p>
 <h2>Find trains between stations</h2>
 <p>Enter station names or codes, such as New Delhi (NDLS) and Kanpur Central (CNB). Select Find trains, then filter by travel day or sort by journey time.</p>
-<h2>Train routes and timetables</h2>
-<nav aria-label="Train schedules"><a href="train-12004.html">12004 · Lucknow Jn. Swarn Shatabdi Express</a>
-<a href="train-12003.html">12003 · New Delhi Swarn Shatabdi Express</a>
-<a href="train-22436.html">22436 · Varanasi Vande Bharat Express</a>
-<a href="train-22435.html">22435 · New Delhi Vande Bharat Express</a>
-<a href="train-12560.html">12560 · Shiv Ganga Express</a>
-<a href="train-12559.html">12559 · Shiv Ganga Express</a></nav>
+<h2>Train time table and routes</h2>
+<nav aria-label="Train schedules"><a href="train-12004.html">12004 · Lucknow Jn. Swarn Shatabdi Express<span>New Delhi → Lucknow Junction NER</span></a>
+<a href="train-12003.html">12003 · New Delhi Swarn Shatabdi Express<span>Lucknow Junction NER → New Delhi</span></a>
+<a href="train-22436.html">22436 · Varanasi Vande Bharat Express<span>New Delhi → Varanasi Junction</span></a>
+<a href="train-22435.html">22435 · New Delhi Vande Bharat Express<span>Varanasi Junction → New Delhi</span></a>
+<a href="train-12560.html">12560 · Shiv Ganga Express<span>New Delhi → Banaras</span></a>
+<a href="train-12559.html">12559 · Shiv Ganga Express<span>Banaras → New Delhi</span></a>
+<details><summary style="cursor:pointer;padding:12px 0">More train schedules</summary>
+<a href="train-20424.html">20424 · Patalkot Express<span>Firozpur Cantt. Junction → Seoni</span></a>
+<a href="train-20423.html">20423 · Patalkot Express<span>Seoni → Firozpur Cantt. Junction</span></a>
+<a href="train-10103.html">10103 · Mandovi Express<span>CSMT → Madgaon Junction</span></a>
+<a href="train-10104.html">10104 · Mandovi Express<span>Madgaon Junction → CSMT</span></a>
+<a href="train-20496.html">20496 · Jodhpur SF Express<span>Hadapsar (Pune) → Jodhpur</span></a>
+<a href="train-20495.html">20495 · Hadapsar SF Express<span>Jodhpur → Hadapsar (Pune)</span></a>
+<a href="train-15087.html">15087 · Sawantwadi Road Express<span>CSMT → Sawantwadi Road</span></a>
+<a href="train-15088.html">15088 · Mumbai CSMT Express<span>Sawantwadi Road → CSMT</span></a>
+</details></nav>
 <h2>What does “Timetable only” mean?</h2>
 <p>The times shown are scheduled. Check the latest report time before travelling. For departures from one station, use the station departure board.</p>
 <small>Where is My Train is an independent web tracker, unaffiliated with Google or Indian Railways. Live reports from Loko can be delayed or unavailable.</small>
